@@ -147,4 +147,25 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://rodriguezd0.github.io/pt/projetos/alpa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rodriguezd0.github.io/proyectos/alpa/"/>
   </url>
+  <url>
+    <loc>https://rodriguezd0.github.io/proyectos/lidar/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rodriguezd0.github.io/proyectos/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rodriguezd0.github.io/en/projects/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rodriguezd0.github.io/pt/projetos/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rodriguezd0.github.io/proyectos/lidar/"/>
+  </url>
+  <url>
+    <loc>https://rodriguezd0.github.io/en/projects/lidar/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rodriguezd0.github.io/proyectos/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rodriguezd0.github.io/en/projects/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rodriguezd0.github.io/pt/projetos/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rodriguezd0.github.io/proyectos/lidar/"/>
+  </url>
+  <url>
+    <loc>https://rodriguezd0.github.io/pt/projetos/lidar/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rodriguezd0.github.io/proyectos/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rodriguezd0.github.io/en/projects/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rodriguezd0.github.io/pt/projetos/lidar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rodriguezd0.github.io/proyectos/lidar/"/>
+  </url>
 </urlset>
